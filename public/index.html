@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ryan's Portfolio</title>
+    <title>Super Health Center Implementation Guide</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary-green: #0a5c36;
-            --secondary-green: #128c5a;
-            --light-green: #e6f5ef;
-            --dark-green: #053321;
-            --accent-green: #16a085;
+            --primary-blue: #0d6efd;
+            --secondary-blue: #0a58ca;
+            --light-blue: #e8f4fd;
+            --dark-blue: #052c65;
+            --accent-blue: #1e88e5;
         }
         
         body {
@@ -32,7 +32,7 @@
         
         .navbar-brand {
             font-weight: 700;
-            color: var(--primary-green);
+            color: var(--primary-blue);
             font-size: 1.5rem;
         }
         
@@ -45,7 +45,7 @@
         }
         
         .nav-link:hover {
-            color: var(--primary-green);
+            color: var(--primary-blue);
         }
         
         .nav-link::after {
@@ -55,7 +55,7 @@
             height: 2px;
             bottom: 0;
             left: 0;
-            background-color: var(--primary-green);
+            background-color: var(--primary-blue);
             transition: width 0.3s;
         }
         
@@ -65,7 +65,7 @@
         
         /* Hero Section */
         .hero {
-            background: linear-gradient(135deg, var(--light-green) 0%, #fff 100%);
+            background: linear-gradient(135deg, var(--light-blue) 0%, #fff 100%);
             padding: 150px 0 100px;
             position: relative;
             overflow: hidden;
@@ -77,7 +77,7 @@
             width: 300px;
             height: 300px;
             border-radius: 50%;
-            background: rgba(10, 92, 54, 0.1);
+            background: rgba(13, 110, 253, 0.1);
             top: -150px;
             right: -150px;
         }
@@ -88,7 +88,7 @@
             width: 200px;
             height: 200px;
             border-radius: 50%;
-            background: rgba(18, 140, 90, 0.1);
+            background: rgba(10, 88, 202, 0.1);
             bottom: -100px;
             left: -100px;
         }
@@ -104,7 +104,7 @@
             transition: all 0.5s ease;
             animation: float 3s ease-in-out infinite;
             width: 100%;
-            max-width: 400px;
+            max-width: 800px;
             height: auto;
         }
         
@@ -128,7 +128,7 @@
             padding-bottom: 15px;
             text-align: center;
             font-weight: 700;
-            color: var(--dark-green);
+            color: var(--dark-blue);
         }
         
         .section-title::after {
@@ -139,7 +139,7 @@
             transform: translateX(-50%);
             width: 60px;
             height: 3px;
-            background-color: var(--primary-green);
+            background-color: var(--primary-blue);
         }
         
         /* About Section */
@@ -147,53 +147,137 @@
             background-color: #fff;
         }
         
-        .skill-bar {
-            height: 6px;
-            background-color: #e9ecef;
-            border-radius: 3px;
-            margin-bottom: 20px;
-            overflow: hidden;
-        }
-        
-        .skill-progress {
-            height: 100%;
-            border-radius: 3px;
-            background: linear-gradient(90deg, var(--secondary-green), var(--primary-green));
-            position: relative;
-            transform: scaleX(0);
-            transform-origin: left;
-            animation: fillBar 1.5s ease forwards;
-        }
-        
-        @keyframes fillBar {
-            to { transform: scaleX(1); }
-        }
-        
-        /* Projects Section */
-        .projects {
-            background-color: var(--light-green);
-        }
-        
-        .project-card {
+        .step-card {
             border: none;
             border-radius: 15px;
             overflow: hidden;
             transition: transform 0.3s, box-shadow 0.3s;
             height: 100%;
+            margin-bottom: 30px;
         }
         
-        .project-card:hover {
+        .step-card:hover {
             transform: translateY(-10px);
             box-shadow: 0 15px 30px rgba(0,0,0,0.1);
         }
         
-        .project-img {
-            height: 200px;
-            object-fit: cover;
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-blue);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-right: 15px;
         }
         
-        .project-badge {
-            background-color: var(--primary-green);
+        /* Guidelines Section */
+        .guidelines {
+            background-color: var(--light-blue);
+        }
+        
+        .guideline-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            margin-bottom: 30px;
+        }
+        
+        .guideline-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .guideline-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+        }
+        
+         /* QR Section */
+        .qr-section {
+            background-color: #fff;
+        }
+        
+        .qr-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .qr-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .qr-code {
+            width: 150px;
+            height: 150px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 0.8rem;
+            text-align: center;
+            padding: 10px;
+            border: 1px dashed #dee2e6;
+        }
+        
+        /* Modal Styling */
+        .modal-qr-image {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .modal-header {
+            background-color: var(--light-blue);
+            border-bottom: 2px solid var(--primary-blue);
+        }
+        
+        .modal-title {
+            font-weight: 600;
+            color: var(--dark-blue);
+        }
+        
+        
+        /* Staffing Section */
+        .staffing {
+            background-color: var(--light-blue);
+        }
+        
+        .staff-card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+            margin-bottom: 30px;
+        }
+        
+        .staff-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .staff-badge {
+            background-color: var(--primary-blue);
             color: white;
         }
         
@@ -203,7 +287,7 @@
         }
         
         .contact-form {
-            background: var(--light-green);
+            background: var(--light-blue);
             padding: 30px;
             border-radius: 15px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
@@ -218,13 +302,13 @@
         }
         
         .form-control:focus {
-            border-color: var(--secondary-green);
-            box-shadow: 0 0 0 0.25rem rgba(18, 140, 90, 0.25);
+            border-color: var(--secondary-blue);
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
         }
         
         /* Footer */
         footer {
-            background-color: var(--dark-green);
+            background-color: var(--dark-blue);
             color: white;
             padding: 40px 0 20px;
         }
@@ -243,7 +327,7 @@
         }
         
         .social-icons a:hover {
-            background: var(--primary-green);
+            background: var(--primary-blue);
             transform: translateY(-5px);
         }
         
@@ -255,7 +339,7 @@
             width: 50px;
             height: 50px;
             border-radius: 50%;
-            background-color: var(--primary-green);
+            background-color: var(--primary-blue);
             color: white;
             display: flex;
             align-items: center;
@@ -271,28 +355,6 @@
         .scroll-top.active {
             opacity: 1;
             visibility: visible;
-        }
-        
-        /* Skills category styling */
-        .skills-category {
-            margin-bottom: 30px;
-        }
-        
-        .category-title {
-            position: relative;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-            color: var(--dark-green);
-        }
-        
-        .category-title::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 3px;
-            background-color: var(--primary-green);
         }
         
         /* Animations */
@@ -329,7 +391,7 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg navbar-light fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="#"><i class="fas fa-leaf me-2"></i>Ryan's Portfolio</a>
+            <a class="navbar-brand" href="#"><i class="fas fa-hospital me-2"></i>SHC Implementation Guide</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -339,17 +401,20 @@
                         <a class="nav-link" href="#home">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
+                        <a class="nav-link" href="#steps">Implementation Steps</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
+                        <a class="nav-link" href="#guidelines">DOH Guidelines</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
+                        <a class="nav-link" href="#staffing">Staffing Pattern</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link" href="#qr">QR Forms</a>
+                    </li>
+                    <!-- <li class="nav-item">
                         <a class="nav-link" href="#contact">Contact</a>
-                    </li>
+                    </li> -->
                 </ul>
             </div>
         </div>
@@ -360,247 +425,637 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-6 hero-content">
-                    <h1 class="display-4 fw-bold mb-4">Hi, I'm <span class="text-success">Ryan</span></h1>
-                    <h3 class="mb-4"><span class="text-success">Frontend Developer</span> & UI/UX Designer</h3>
+                    <h1 class="display-4 fw-bold mb-4">Super Health Center <span class="text-primary">Implementation Guide</span></h1>
+                    <h3 class="mb-4">Based on <span class="text-primary">DOH Guidelines</span></h3>
                     <p class="lead mb-4">
-                        I create beautiful, functional, and responsive websites that provide amazing user experiences.
+                        A comprehensive step-by-step guide for establishing Super Health Centers with staffing patterns, requirements, and digital form access via QR codes.
                     </p>
                     <div class="d-flex flex-wrap">
-                        <a href="#about" class="btn btn-success btn-lg me-3 mb-3"><i class="fas fa-code me-2"></i>About me</a>
-                        <a href="#contact" class="btn btn-outline-success btn-lg mb-3"><i class="fas fa-envelope me-2"></i>Contact Me</a>
+                        <a href="#steps" class="btn btn-primary btn-lg me-3 mb-3"><i class="fas fa-list-ol me-2"></i>Implementation Steps</a>
+                        <a href="#qr" class="btn btn-outline-primary btn-lg mb-3"><i class="fas fa-qrcode me-2"></i>Access Forms</a>
                     </div>
                 </div>
                 <div class="col-lg-6 text-center">
-                    <img src="Image001.jpg" alt="Ryan Anthon" class="hero-img">
+                    <img src="image1.webp" alt="Super Health Center" class="hero-img">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
+    <!-- Implementation Steps Section -->
+    <section id="steps" class="about">
         <div class="container">
-            <h2 class="section-title">About Me</h2>
+            <h2 class="section-title">Implementation Steps</h2>
             <div class="row">
-                <!-- Bio Section -->
-                <div class="col-lg-6">
-                    <p class="lead">
-                        I'm <strong>Ryan Anthon</strong>, a Digital Design and Multimedia Instructor at <a href="https://www.wesleyan.edu.ph/aurora-campus/" target="_blank">Wesleyan University-Philippines</a>, specializing in web technologies and creative media.
-                    </p>
-                    <p>
-                        With a strong foundation in <strong>Web Assembly</strong>, <strong>Web Development</strong>, and <strong>Digital Design</strong>, I bring both creative vision and technical expertise into the classroom. I guide students in building visually compelling, interactive, and accessible digital experiences using modern tools and standards.
-                    </p>
-                    <p>
-                        Beyond teaching, I actively explore innovations in UI/UX design, multimedia production, and responsive design—ensuring my work remains aligned with current trends in design and development.
-                    </p>
-                </div>
-
-                <!-- Skills Cards -->
-                <div class="col-lg-6">
-                    <div class="row">
-                        <div class="col-sm-6 mb-4">
-                            <div class="p-4 bg-light rounded shadow-sm fade-in">
-                                <div class="text-success mb-3">
-                                    <i class="fas fa-laptop-code fa-2x"></i>
-                                </div>
-                                <h5 class="text-success">Web Development</h5>
-                                <p>Building responsive and standards-compliant web applications</p>
+                <!-- Step 1 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">1</div>
+                                <h4 class="card-title mb-0">Site Selection & Assessment</h4>
                             </div>
-                        </div>
-                        <div class="col-sm-6 mb-4">
-                            <div class="p-4 bg-light rounded shadow-sm fade-in">
-                                <div class="text-success mb-3">
-                                    <i class="fas fa-palette fa-2x"></i>
-                                </div>
-                                <h5 class="text-success">Digital Design</h5>
-                                <p>Creating visual content with creativity and usability in mind</p>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 mb-4">
-                            <div class="p-4 bg-light rounded shadow-sm fade-in">
-                                <div class="text-success mb-3">
-                                    <i class="fas fa-video fa-2x"></i>
-                                </div>
-                                <h5 class="text-success">Multimedia Production</h5>
-                                <p>Editing and producing engaging multimedia content</p>
-                            </div>
-                        </div>
-                        <div class="col-sm-6 mb-4">
-                            <div class="p-4 bg-light rounded shadow-sm fade-in">
-                                <div class="text-success mb-3">
-                                    <i class="fas fa-object-group fa-2x"></i>
-                                </div>
-                                <h5 class="text-success">UI/UX Design</h5>
-                                <p>Designing user-centered interfaces and seamless experiences</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills bg-light">
-        <div class="container">
-            <h2 class="section-title">My Skills</h2>
-            <div class="row">
-                <!-- Web Development Skills -->
-                <div class="col-md-6 skills-category">
-                    <h4 class="category-title">Web Development</h4>
-                    
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>HTML/CSS</h5>
-                            <span>90%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 90%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>JavaScript</h5>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>Bootstrap</h5>
-                            <span>95%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 95%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>Web Assembly</h5>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>PHP</h5>
-                            <span>80%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 80%"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Design & Multimedia Skills -->
-                <div class="col-md-6 skills-category">
-                    <h4 class="category-title">Design & Multimedia</h4>
-                    
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>UI/UX Design</h5>
-                            <span>75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>Adobe Creative Suite</h5>
-                            <span>75%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 75%"></div>
-                        </div>
-                    </div>
-
-                    <div class="mb-4 fade-in">
-                        <div class="d-flex justify-content-between">
-                            <h5>Photography & Videography</h5>
-                            <span>85%</span>
-                        </div>
-                        <div class="skill-bar">
-                            <div class="skill-progress" style="width: 85%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">My Projects</h2>
-            <div class="row">
-                <!-- Project 1 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="card project-card fade-in">
-                        <img src="https://placehold.co/600x400/128c5a/FFFFFF?text=Web+Project" class="card-img-top project-img" alt="Web Development Project">
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between align-items-center mb-2">
-                                <h5 class="card-title mb-0">E-Learning Platform</h5>
-                                <span class="badge project-badge">Web Dev</span>
-                            </div>
-                            <p class="card-text">An interactive e-learning platform with course management and progress tracking features.</p>
-                            <div class="d-flex justify-content-between">
-                               
-                            </div>
+                            <p class="card-text">
+                                Identify suitable location based on population density, accessibility, and proximity to existing health facilities. Conduct feasibility study and community consultation.
+                            </p>
+                            <ul>
+                                <li>Minimum land area: 1,000 sqm</li>
+                                <li>Accessible to public transportation</li>
+                                <li>Proximity to residential areas</li>
+                                <li>Availability of utilities</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Project 2 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="card project-card fade-in">
-                        <img src="https://placehold.co/600x400/0a5c36/FFFFFF?text=UI+Design" class="card-img-top project-img" alt="UI Design Project">
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between align-items-center mb-2">
-                                <h5 class="card-title mb-0">Fitness App UI</h5>
-                                <span class="badge project-badge">UI/UX</span>
+                <!-- Step 2 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">2</div>
+                                <h4 class="card-title mb-0">Infrastructure Planning</h4>
                             </div>
-                            <p class="card-text">A mobile application interface design for fitness tracking with workout plans and progress analytics.</p>
-                            <div class="d-flex justify-content-between">
-                                
-                            </div>
+                            <p class="card-text">
+                                Design facility layout according to DOH standards. Include consultation rooms, treatment areas, laboratory, pharmacy, and administrative offices.
+                            </p>
+                            <ul>
+                                <li>Architectural design approval</li>
+                                <li>Compliance with building codes</li>
+                                <li>Accessibility features</li>
+                                <li>Infection control measures</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Project 3 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="card project-card fade-in">
-                        <img src="https://placehold.co/600x400/16a085/FFFFFF?text=Multimedia" class="card-img-top project-img" alt="Multimedia Project">
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between align-items-center mb-2">
-                                <h5 class="card-title mb-0">Product Promo Video</h5>
-                                <span class="badge project-badge">Multimedia</span>
+                <!-- Step 3 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">3</div>
+                                <h4 class="card-title mb-0">Staff Recruitment & Training</h4>
                             </div>
-                            <p class="card-text">A promotional video for a tech product launch, including motion graphics and visual effects.</p>
-                            <div class="d-flex justify-content-between">
-                               
+                            <p class="card-text">
+                                Recruit qualified healthcare professionals according to staffing pattern. Provide orientation and training on SHC protocols and digital systems.
+                            </p>
+                            <ul>
+                                <li>Medical Officer IV</li>
+                                <li>Nurses and midwives</li>
+                                <li>Medical technologists</li>
+                                <li>Administrative staff</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">4</div>
+                                <h4 class="card-title mb-0">Equipment & Supply Procurement</h4>
                             </div>
+                            <p class="card-text">
+                                Acquire medical equipment, furniture, and supplies based on DOH standard list. Ensure availability of essential medicines and laboratory reagents.
+                            </p>
+                            <ul>
+                                <li>Medical equipment</li>
+                                <li>Laboratory apparatus</li>
+                                <li>Office furniture</li>
+                                <li>IT infrastructure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">5</div>
+                                <h4 class="card-title mb-0">Digital System Setup</h4>
+                            </div>
+                            <p class="card-text">
+                                Implement health information system, electronic medical records, and QR code-based form access. Train staff on digital platforms.
+                            </p>
+                            <ul>
+                                <li>Electronic Medical Records</li>
+                                <li>Telemedicine capabilities</li>
+                                <li>QR code form system</li>
+                                <li>Data privacy compliance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 6 -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card step-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="step-number">6</div>
+                                <h4 class="card-title mb-0">Operationalization & Monitoring</h4>
+                            </div>
+                            <p class="card-text">
+                                Launch SHC services, conduct community awareness campaigns, and establish monitoring and evaluation systems for continuous improvement.
+                            </p>
+                            <ul>
+                                <li>Service delivery protocols</li>
+                                <li>Quality assurance measures</li>
+                                <li>Community engagement</li>
+                                <li>Performance monitoring</li>
+                            </ul>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- DOH Guidelines Section -->
+    <section id="guidelines" class="guidelines">
+        <div class="container">
+            <h2 class="section-title">DOH Guidelines & Requirements</h2>
+            <div class="row">
+                <!-- Guideline 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-clipboard-list"></i>
+                            </div>
+                            <h4 class="card-title">Licensing Requirements</h4>
+                            <p class="card-text">
+                                Compliance with DOH licensing standards for primary care facilities, including facility standards, service capabilities, and staffing requirements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guideline 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-stethoscope"></i>
+                            </div>
+                            <h4 class="card-title">Service Packages</h4>
+                            <p class="card-text">
+                                Implementation of standardized service packages including maternal and child health, family planning, immunization, and management of common illnesses.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guideline 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-file-medical"></i>
+                            </div>
+                            <h4 class="card-title">Health Information System</h4>
+                            <p class="card-text">
+                                Establishment of electronic medical records, reporting systems, and data management following DOH protocols for health information.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guideline 4 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-hand-holding-medical"></i>
+                            </div>
+                            <h4 class="card-title">Infection Control</h4>
+                            <p class="card-text">
+                                Implementation of standard precautions, waste management protocols, and facility design to prevent healthcare-associated infections.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guideline 5 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <h4 class="card-title">Quality Assurance</h4>
+                            <p class="card-text">
+                                Regular monitoring of service quality, patient satisfaction, clinical outcomes, and compliance with DOH standards and protocols.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Guideline 6 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card guideline-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="guideline-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h4 class="card-title">Community Engagement</h4>
+                            <p class="card-text">
+                                Active involvement of community stakeholders in planning, implementation, and monitoring of SHC services and programs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Staffing Pattern Section -->
+    <section id="staffing" class="staffing">
+        <div class="container">
+            <h2 class="section-title">Staffing Pattern</h2>
+            <div class="row">
+                <!-- Medical Staff -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="card-title mb-0">Medical Staff</h4>
+                                <span class="badge staff-badge">4-6</span>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-user-md me-2 text-primary"></i>Medical Officer IV (1)</li>
+                                <li><i class="fas fa-user-md me-2 text-primary"></i>Medical Officer III (1-2)</li>
+                                <li><i class="fas fa-user-md me-2 text-primary"></i>Dentist (1)</li>
+                                <li><i class="fas fa-user-md me-2 text-primary"></i>Public Health Associate (1-2)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Nursing Staff -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="card-title mb-0">Nursing Staff</h4>
+                                <span class="badge staff-badge">6-8</span>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-user-nurse me-2 text-primary"></i>Nurse V (1)</li>
+                                <li><i class="fas fa-user-nurse me-2 text-primary"></i>Nurse III (2-3)</li>
+                                <li><i class="fas fa-user-nurse me-2 text-primary"></i>Nurse II (2-3)</li>
+                                <li><i class="fas fa-user-nurse me-2 text-primary"></i>Midwife (1)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Allied Health -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="card-title mb-0">Allied Health</h4>
+                                <span class="badge staff-badge">4-5</span>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-microscope me-2 text-primary"></i>Medical Technologist (2)</li>
+                                <li><i class="fas fa-pills me-2 text-primary"></i>Pharmacist (1)</li>
+                                <li><i class="fas fa-x-ray me-2 text-primary"></i>Radiologic Technologist (1)</li>
+                                <li><i class="fas fa-heartbeat me-2 text-primary"></i>Nutritionist-Dietitian (1)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Administrative Staff -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="card-title mb-0">Administrative Staff</h4>
+                                <span class="badge staff-badge">5-7</span>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-user-tie me-2 text-primary"></i>Administrative Officer (1)</li>
+                                <li><i class="fas fa-file-invoice me-2 text-primary"></i>Bookkeeper (1)</li>
+                                <li><i class="fas fa-desktop me-2 text-primary"></i>IT Officer (1)</li>
+                                <li><i class="fas fa-users me-2 text-primary"></i>Support Staff (2-4)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Public Health -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h4 class="card-title mb-0">Public Health</h4>
+                                <span class="badge staff-badge">3-4</span>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-head-side-mask me-2 text-primary"></i>Public Health Nurse (1)</li>
+                                <li><i class="fas fa-hand-holding-heart me-2 text-primary"></i>Health Education Officer (1)</li>
+                                <li><i class="fas fa-chart-line me-2 text-primary"></i>Epidemiologist (1)</li>
+                                <li><i class="fas fa-handshake me-2 text-primary"></i>Social Worker (1)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Total Staff -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card staff-card fade-in bg-primary text-white">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title">Total Staff</h3>
+                            <h1 class="display-4 fw-bold">22-30</h1>
+                            <p class="card-text">Healthcare professionals and support staff</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Forms Section -->
+    <section id="qr" class="qr-section">
+        <div class="container">
+            <h2 class="section-title">Access Forms via QR Codes</h2>
+            <p class="text-center mb-5">Scan these QR codes to access digital forms and resources for Super Health Center implementation</p>
+            <div class="row">
+                <!-- QR 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>Classification of Hospital</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">Classification of Hospital</h4>
+                            <p class="card-text">
+                                Form for evaluating potential locations for Super Health Center establishment.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal1">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QR 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>Application For License to Operate a General Clinical Laboratory</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">Application For License to Operate a General Clinical Laboratory</h4>
+                            <p class="card-text">
+                                Template for General Clinical Laboratory.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal2">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QR 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>DOH-HFSRB-QOP-01-Form 2</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">DOH-HFSRB-QOP-01-Form 2</h4>
+                            <p class="card-text">
+                                DOH-HFSRB-QOP-01-Form 2 Form.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal3">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QR 4 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>Checklist Of Requirements for Medical X-RAY Facility</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">Checklist Of Requirements for Medical X-RAY Facility</h4>
+                            <p class="card-text">
+                                Checklist Of Requirements for Initial Issuance / Renewal Of   A License To Operate (LTO) A Medical X-RAY Facility.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal4">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QR 5 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>Assessment Tool for Ambulance Service Provider</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">Assessment Tool for Licensing an Ambulance and Ambulance Service Provider</h4>
+                            <p class="card-text">
+                                Assessment Tool for Licensing an Ambulance and Ambulance Service Provider.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal5">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- QR 6 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card qr-card fade-in">
+                        <div class="card-body p-4 text-center">
+                            <div class="qr-code">
+                                <div>
+                                    <i class="fas fa-qrcode fa-3x mb-2 text-primary"></i>
+                                    <p>DOH-HFSRB-QOP-01-Form1</p>
+                                </div>
+                            </div>
+                            <h4 class="card-title">DOH-HFSRB-QOP-01-Form1</h4>
+                            <p class="card-text">
+                                DOH-HFSRB-QOP-01-Form1.
+                            </p>
+                            <button type="button" class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#qrModal6">
+                                View QR Code
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QR Code Modals -->
+    
+    <!-- Modal 1: Site Assessment -->
+    <div class="modal fade" id="qrModal1" tabindex="-1" aria-labelledby="qrModal1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal1Label">Classification of Hospital QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/Introduction_  CLASSIFICATION OF  HOSPITALS .jpeg" alt="Classification of Hospital" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code to access the Site Assessment Form</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://www.dbm.gov.ph/wp-content/uploads/Issuances/2013/Joint%20Circular%202013/DOH/Manual%20RSSGH_%203%20levels.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 2: Staffing Pattern -->
+    <div class="modal fade" id="qrModal2" tabindex="-1" aria-labelledby="qrModal2Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal2Label">Application For License to Operate a General Clinical Laboratory QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/APPLICATION FOR LICENSE TO OPERATE A GENERAL CLINICAL LABORATORY.jpeg" alt="Application For License to Operate a General Clinical Laboratory QR Code QR Code" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code to access the SApplication For License to Operate a General Clinical Laboratory</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://formsphilippines.com/downloads/DOH/General_Clinical_Laboratory/Application_Forms/01-Application%28License-to-Operate%29.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 3: Equipment List -->
+    <div class="modal fade" id="qrModal3" tabindex="-1" aria-labelledby="qrModal3Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal3Label">DOH-HFSRB-QOP-01-Form 2 Form QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/DOH-HFSRB-QOP-01-Form 2.jpeg" alt="DOH-HFSRB-QOP-01-Form 2 Form QR Code" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code DOH-HFSRB-QOP-01-Form 2 Form</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://caro.doh.gov.ph/wp-content/uploads/2025/01/Application-Form-2-DOH-HFSRB-QOP01Form-2-rev4-1-10-2025.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 4: Licensing -->
+    <div class="modal fade" id="qrModal4" tabindex="-1" aria-labelledby="qrModal4Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal4Label">Checklist Of Requirements for Initial Issuance / Renewal Of   A License To Operate (LTO) A Medical X-RAY Facility</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/CHECKLIST OF REQUIREMENTS FOR INITIAL ISSUANCE _ RENEWAL OF   A LICENSE TO OPERATE (LTO) A MEDICAL X.jpeg" alt="Medical X-RAY Facility QR Code" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code to access the Checklist Of Requirements for Initial Issuance / Renewal Of   A License To Operate (LTO) A Medical X-RAY Facility</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://www.fda.gov.ph/wp-content/uploads/2021/03/LAF_MEDICAL-X-RAY-FACILITY.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 5: Patient Forms -->
+    <div class="modal fade" id="qrModal5" tabindex="-1" aria-labelledby="qrModal5Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal5Label">Assessment Tool for Licensing an Ambulance and Ambulance Service Provider QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/ASSESSMENT TOOL FOR LICENSING AN AMBULANCE AND AMBULANCE SERVICE PROVIDER.jpeg" alt="Ambulance Service Provider Forms QR Code" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code to access the Assessment Tool for Licensing an Ambulance and Ambulance Service Provider</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://formsphilippines.com/downloads/DOH/Birthing-Home-Infirmary-Hospital/Ambulance-Service-Provide/02-Assessment_Tool.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal 6: M&E Tools -->
+    <div class="modal fade" id="qrModal6" tabindex="-1" aria-labelledby="qrModal6Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="qrModal6Label">DOH-HFSRB-QOP-01-Form1 QR Code</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img src="img/DOH-HFSRB-QOP-01-Form1  .jpeg" alt="DOH-HFSRB-QOP-01-Form1 QR Code" class="modal-qr-image mb-3">
+                    <p class="mb-3">Scan this QR code to access the DOH-HFSRB-QOP-01-Form1 QR Code</p>
+                    <div class="d-grid gap-2">
+                        <a href="https://caro.doh.gov.ph/wp-content/uploads/2022/08/Application-for-License-to-Operate-Form-1-Rev2-8-31-2022.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-external-link-alt me-2"></i>Open Form Directly
+                        </a>
+                        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact">
+    <!-- <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
+            <h2 class="section-title">Contact DOH for Assistance</h2>
             <div class="row justify-content-center">
                 <div class="col-lg-8">
                     <div class="contact-form fade-in">
@@ -620,14 +1075,25 @@
                                 </div>
                             </div>
                             <div class="form-group">
-                                <input type="text" class="form-control" id="subject" placeholder="Subject" required>
-                                <div class="invalid-feedback">Please provide a subject.</div>
+                                <input type="text" class="form-control" id="organization" placeholder="Organization" required>
+                                <div class="invalid-feedback">Please provide your organization.</div>
+                            </div>
+                            <div class="form-group">
+                                <select class="form-control" id="inquiry" required>
+                                    <option value="" disabled selected>Select Inquiry Type</option>
+                                    <option value="licensing">Licensing Requirements</option>
+                                    <option value="staffing">Staffing Pattern</option>
+                                    <option value="facility">Facility Standards</option>
+                                    <option value="funding">Funding Assistance</option>
+                                    <option value="other">Other</option>
+                                </select>
+                                <div class="invalid-feedback">Please select an inquiry type.</div>
                             </div>
                             <div class="form-group">
                                 <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
                                 <div class="invalid-feedback">Please provide a message.</div>
                             </div>
-                            <button type="submit" class="btn btn-success btn-lg w-100">
+                            <button type="submit" class="btn btn-primary btn-lg w-100">
                                 <i class="fas fa-paper-plane me-2"></i>Send Message
                             </button>
                         </form>
@@ -635,49 +1101,14 @@
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
     <!-- Footer -->
     <footer>
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <p class="mb-0">&copy; 2025 Ryan's Portfolio. All rights reserved. | For Educational Purpose Only</p>
-                </div>
-                <div class="col-md-6 text-md-end">
-                    <div class="social-icons">
-                        <!-- GitHub -->
-                        <a href="https://github.com/RyanAnthon" target="_blank">
-                            <i class="fab fa-github"></i>
-                        </a>
-
-                        <!-- Netlify -->
-                        <a href="https://www.netlify.com/" target="_blank" class="netlify-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#00C7B7" viewBox="0 0 24 24">
-                                <path d="M22.548 9.224a.828.828 0 0 0-.517-.216l-1.776-.133-1.62-2.862a.828.828 0 0 0-1.082-.324l-2.17 1.078-1.586-2.814a.828.828 0 0 0-1.144-.311L8.6 5.428 6.438 1.731A.828.828 0 0 0 5.31 1.42L1.577 3.385a.828.828 0 0 0-.31 1.143L5.35 13.6a.828.828 0 0 0 1.144.311l3.658-2.092 1.882 3.338a.828.828 0 0 0 1.143.311l5.03-2.878 1.52 2.695a.828.828 0 0 0 1.144.311l3.734-2.027a.828.828 0 0 0 .31-1.143l-2.367-4.193Z"/>
-                            </svg>
-                        </a>
-
-                        <!-- Google -->
-                        <a href="https://www.google.com/" target="_blank" class="google-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                                <path fill="#4285F4" d="M23.49 12.27c0-.82-.07-1.42-.23-2.04H12v3.72h6.52c-.13 1.05-.82 2.63-2.35 3.7l-.02.11 3.41 2.64.24.02c2.17-2.01 3.43-4.96 3.43-8.15z"/>
-                                <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.79-2.94c-1.01.7-2.36 1.19-4.16 1.19-3.18 0-5.87-2.13-6.83-5.09h-4v3.18A12 12 0 0012 24z"/>
-                                <path fill="#FBBC05" d="M5.17 14.25a7.17 7.17 0 01-.37-2.25c0-.78.13-1.54.35-2.25v-3.18h-4A11.99 11.99 0 000 12c0 1.93.47 3.74 1.3 5.31l3.87-3.06z"/>
-                                <path fill="#EA4335" d="M12 4.75c1.76 0 2.95.76 3.63 1.39l2.66-2.66C17.95 1.95 15.23.86 12 .86A12 12 0 001.3 6.69l3.87 3.06c.96-2.96 3.65-5.09 6.83-5.09z"/>
-                            </svg>
-                        </a>
-
-                        <!-- Microsoft -->
-                        <a href="https://www.microsoft.com/" target="_blank" class="microsoft-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
-                                <path fill="#F25022" d="M2 2h9v9H2z"/>
-                                <path fill="#7FBA00" d="M13 2h9v9h-9z"/>
-                                <path fill="#00A4EF" d="M2 13h9v9H2z"/>
-                                <path fill="#FFB900" d="M13 13h9v9h-9z"/>
-                            </svg>
-                        </a>
-                    </div>
+                    <p class="mb-0">&copy; 2025 Super Health Center Implementation Guide. All rights reserved. | For Educational Purpose Only</p>
                 </div>
             </div>
         </div>
@@ -748,7 +1179,7 @@
                     
                     // Basic validation
                     let isValid = true;
-                    const inputs = contactForm.querySelectorAll('input, textarea');
+                    const inputs = contactForm.querySelectorAll('input, textarea, select');
                     
                     inputs.forEach(input => {
                         if (!input.value.trim()) {
@@ -761,7 +1192,7 @@
                     
                     if (isValid) {
                         // In a real application, you would submit the form data to a server
-                        alert('Thank you for your message! I will get back to you soon.');
+                        alert('Thank you for your inquiry! The DOH team will contact you soon.');
                         contactForm.reset();
                     }
                 });
